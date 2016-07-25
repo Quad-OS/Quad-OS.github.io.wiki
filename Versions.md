@@ -18,10 +18,10 @@
 </table>
 <h2 id = "pre-alpha">Pre-Alpha</h2>
 <br>
-<p>The beginnings of Box with no official wiki information.</p>
+<p>The beginnings of Quad-OS with no official wiki information.</p>
 <br>
 <h2 id = "alpha">Alpha</h2>
 <br>
-<p>The first stable version of Box containg local storage. Information can be found at the <a href = "home">home</a> page.</p>
+<p>The first stable version of Quad-OS containing local storage. Information can be found at the <a href = "home">home</a> page.</p>
 </body>
 </html>
