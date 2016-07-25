@@ -2,7 +2,6 @@
 <html>
 
 <body>
-<center>
 <h1>Welcome to the Quad-OS[.github.io] wiki! In this wiki you can find out the fundamentals of Quad-OS.</h1>
 <table id="t01">
   <tr>
@@ -12,20 +11,30 @@
   </tr>
   <tr>
     <td>1</td>
-    <td></td>
-    <td></td>
+    <td><a href = "#interface">Interface</a></td>
+    <td>The interface of Quad-OS</td>
   </tr>
   <tr>
     <td>2</td>
-    <td></td>
-    <td></td>
+    <td><a href = "#functions">Functions</a></td>
+    <td>The functions of Quad-OS</td>
   </tr>
   <tr>
     <td>3</td>
-    <td></td>
-    <td></td>
+    <td><a href = "#Ls">Local Storage</a></td>
+    <td>The Local Storage of Quad-OS</td>
   </tr>
 </table>
-</center>
+<h2 id = "interface">Interface</h2>
+<br>
+<p>The layout of Quad-OS is quiet simple, but may require some explaining. On the right of Quad-OS are all of the operating <a href = "#functions">functions</a>. There are; 
+<ul>
+<li>Alpha: 4 buttons and two switches.<br>The first button says "Box" on it. This is a link to the Quad-OS version of Box. The second button says "Google" on it. This is a link to a custom google search engine implemented into Quad-OS. The third button says "Game" on it. This is a link to a custom made game implemented into Quad-OS.</li>
+</ul>
+</p>
+<br>
+<h2 id = "functions">Functions</h2>
+<br>
+<h2 id = "Ls">Local Storage</h2>
 </body>
 </html>
