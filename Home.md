@@ -21,7 +21,7 @@
   </tr>
   <tr>
     <td>3</td>
-    <td><a href = "#local">Local Storage</a></td>
+    <td><a href = "#storage">Local Storage</a></td>
     <td>The Local Storage of Quad-OS</td>
   </tr>
 </table>
@@ -40,7 +40,7 @@
 <li>Alpha: Box (the personal Assistant), Google Custom Search Engine, a game, and toggle-able switches.</li>
 </ul></p>
 <br>
-<h2 id = "local">Local Storage</h2>
+<h2 id = "storage">Local Storage</h2>
 <br>
 <p>Dedicated storage on an internet browser that allows information from a website to be stored, either temporarily or "forever".</p>
 </body>
