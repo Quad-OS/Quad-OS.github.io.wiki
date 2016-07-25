@@ -35,6 +35,11 @@
 <br>
 <h2 id = "functions">Functions</h2>
 <br>
+<p>Quad-OS has a few functions which I will try to sum up based off the version
+<ul>
+<li>Alpha: Box (the personal Assistant), Google Custom Search Engine, a game, and toggle-able switches.</li>
+</ul></p>
+<br>
 <h2 id = "Ls">Local Storage</h2>
 </body>
 </html>
