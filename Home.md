@@ -41,5 +41,7 @@
 </ul></p>
 <br>
 <h2 id = "Ls">Local Storage</h2>
+<br>
+<p>Dedicated storage on an internet browser that allows information from a website to be stored, either temporarily or "forever".</p>
 </body>
 </html>
