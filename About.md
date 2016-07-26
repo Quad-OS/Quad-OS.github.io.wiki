@@ -13,6 +13,8 @@
     <td><a href = "#about">About</a></td>
   </tr>
 </table>
-<h2 id = "about">About</h1>
+<h2 id = "about">About</h2>
+<br>
+<p>Quad-OS is an online work-in-progress operating system that contains local storage to allow any information entered into Quad-OS to be saved and accessed only on your computer.</p>
 </body>
 </html>
