@@ -1,8 +1,8 @@
 <DOCTYPE html>
 <html>
 <body>
-<a href = "home" target = "_blank">home</a>
+<a href = "home"">Home</a>
 <br>
-<a href = >About</a>
+<a href = "about">About</a>
 </body>
 </html>
