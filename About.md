@@ -13,6 +13,6 @@
     <td><a href = "#about">About</a></td>
   </tr>
 </table>
-
+<h2 id = "about">About</h1>
 </body>
 </html>
