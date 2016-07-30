@@ -39,6 +39,12 @@
 <br>
 <h2 id  = "functions">Functions</h2>
 <br>
+<p>
+<ul>
+<li>Pre-Alpha :Math, Local Storage, Speech to Text, Text to speech, and uploading ( :arrow_up: ) .txt files with questions (first half) and answers(second half)</li>
+</ul>
+</p>
+<br>
 <h2 id = "storage">Local Storage</h2>
 <br>
 <p>Dedicated storage on an internet browser that allows information from a website to be stored, either temporarily or "forever".</p>
