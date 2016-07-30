@@ -41,7 +41,8 @@
 <br>
 <p>
 <ul>
-<li>Pre-Alpha :Math, Local Storage, Speech to Text, Text to speech, and uploading ( :arrow_up: ) .txt files with questions (first half) and answers(second half)</li>
+<li>Pre-Alpha :Math, Local Storage, Speech to Text, Text to speech, and uploading ( :arrow_up: ) .txt files with questions (first half) and answers (second half).</li>
+<li>Alpha :Math, Local Storage, Speech to Text, Text to speech, and uploading ( :arrow_up: ) .txt files with questions (first half) and answers (second half).</li>
 </ul>
 </p>
 <br>
