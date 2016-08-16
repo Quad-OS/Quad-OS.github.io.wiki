@@ -30,6 +30,6 @@
 <br>
 <h2 id = "beta">Beta</h2>
 <br>
-<p>Local storage along with options were removed, and Scribble™ was added to Quad-OS/p>
+<p>Local storage along with options were removed, and Scribble™ was added to Quad-OS.</p>
 </body>
 </html>
