@@ -15,6 +15,10 @@
     <td>2</td>
     <td><a href = "#alpha">Alpha</a></td>
   </tr>
+  <tr>
+     <td>3</td>
+     <td><a href = "#beta">Beta</a></td>
+  </tr>
 </table>
 <h2 id = "pre-alpha">Pre-Alpha</h2>
 <br>
