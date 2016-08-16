@@ -22,10 +22,14 @@
 </table>
 <h2 id = "pre-alpha">Pre-Alpha</h2>
 <br>
-<p>First Version</p>
+<p>First Version.</p>
 <br>
 <h2 id = "alpha">Alpha</h2>
 <br>
 <p>Local storage was added along with options.</p>
+<br>
+<h2 id = "beta">Beta</h2>
+<br>
+<p>Local storage along with options were removed, and Scribble™ was added to Quad-OS/p>
 </body>
 </html>
