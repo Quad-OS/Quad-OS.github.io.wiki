@@ -27,5 +27,9 @@
 <h2 id = "alpha">Alpha</h2>
 <br>
 <p>The first stable version of Quad-OS containing local storage. Information can be found at the <a href = "home">home</a> page.</p>
+<br>
+<h2 id  = "beta">Beta</h2>
+<br>
+<p>The Beta version is the version where local storage and switches/options for Quad-OS were removed, and modals were added into it, along with the beginnings of a Battery API.</p>
 </body>
 </html>
