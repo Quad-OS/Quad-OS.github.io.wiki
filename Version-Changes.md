@@ -20,5 +20,12 @@
     <td><a href = "#beta">Beta</a></td>
   </tr>
 </table>
+<h2 id = "pre-alpha">Pre-Alpha</h2>
+<br>
+<p>First Version</p>
+<br>
+<h2 id = "alpha">Alpha</h2>
+<br>
+<p>Local storage was added along with options.</p>
 </body>
 </html>
