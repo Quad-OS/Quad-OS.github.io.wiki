@@ -30,5 +30,4 @@
 <br>
 <h2 id = "beta">Beta</h2>
 <br>
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/Y8D4O"><a href="//imgur.com/Y8D4O">Quad-OS Beta</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script></body>
-</html>
+<a href = "http://imgur.com/a/Y8D4O" target = "_blank">Album</a></html>
