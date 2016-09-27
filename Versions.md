@@ -38,6 +38,6 @@
 <br>
 <h2 id = "v1.0">v1.0</h2>
 <br>
-<p>v1.0 is the first "major release version including a new Quad-OS Interface and many new functions.</p>
+<p>v1.0 is the first "major" release version including a new Quad-OS Interface and many new functions.</p>
 </body>
 </html>
