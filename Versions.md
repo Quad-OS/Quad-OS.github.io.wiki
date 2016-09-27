@@ -36,7 +36,7 @@
 <br>
 <p>The Beta version is the version where local storage and switches/options for Quad-OS were removed, and modals were added into it, along with the beginnings of a Battery API.</p>
 <br>
-<h2 id = "v1.0">
+<h2 id = "v1.0">v1.0</h2>
 <br>
 <p>v1.0 is the first "major release version including a new Quad-OS Interface and many new functions.</p>
 </body>
