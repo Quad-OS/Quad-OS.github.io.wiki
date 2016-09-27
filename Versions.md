@@ -21,7 +21,7 @@
   </tr>
   <tr>
      <td>4</td>
-     <td><a href = "#v1.0">v1.0</a></td>
+     <td><a href = "#v1dot0">v1.0</a></td>
   </tr>
 </table>
 <h2 id = "pre-alpha">Pre-Alpha</h2>
@@ -36,7 +36,7 @@
 <br>
 <p>The Beta version is the version where local storage and switches/options for Quad-OS were removed, and modals were added into it, along with the beginnings of a Battery API.</p>
 <br>
-<h2 id = "v1.0">v1.0</h2>
+<h2 id = "v1dot0">v1.0</h2>
 <br>
 <p>v1.0 is the first "major" release version including a new Quad-OS Interface and many new functions.</p>
 </body>
